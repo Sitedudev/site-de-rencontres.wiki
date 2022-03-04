@@ -9,7 +9,7 @@ Sur **MAMP** ce fichier se trouve ici :
  
  
 Sur **XAMP** ou **WAMP** ce fichier se trouve ici : 
-* XAMP\php\phpX.X.X
+* XAMP\php\
  
 *** 
 Les lignes à décommenter sont : 
@@ -36,5 +36,5 @@ Sous MAMP :
 * Coller les fichier --> MAMP\bin\apache\bin\
 
 Sous XAMP ou WAMP : 
-* Copier les fichiers --> XAMP\php\phpX.X.X
+* Copier les fichiers --> XAMP\php\
 * Coller les fichier --> XAMP\apache\bin\
